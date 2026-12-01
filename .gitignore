@@ -1,0 +1,11 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini

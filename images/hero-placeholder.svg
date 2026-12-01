@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-labelledby="title">
+  <title id="title">Quidkeep: take control of your subscriptions</title>
+  <rect width="1280" height="480" fill="#F7F3EE"/>
+  <rect y="468" width="1280" height="12" fill="#C2500A"/>
+  <text x="640" y="235" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="112" fill="#1C1A17">Quidkeep</text>
+  <text x="640" y="310" text-anchor="middle" font-family="system-ui, 'Segoe UI', Arial, sans-serif" font-size="34" fill="#1C1A17">Take control of your subscriptions</text>
+</svg>
