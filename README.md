@@ -2,7 +2,7 @@
 
 **A subscription tracker that shows you what you're paying for, and helps you cancel what you don't use.**
 
-![Quidkeep: take control of your subscriptions](images/hero-placeholder.svg)
+![Quidkeep: take control of your subscriptions](images/hero.svg)
 
 🌐 [quidkeep.com](https://quidkeep.com)
 
@@ -17,6 +17,12 @@ Subscriptions are easy to start and easy to forget. People lose track of what th
 - **Guided cancellation help:** get support when you want to cancel.
 - **Chrome extension:** use Quidkeep from your browser, with the same account as the app.
 - **Google sign-in:** sign in with an existing Google account.
+
+<p align="center">
+  <img src="images/extension-subscriptions.png" width="360" alt="The Quidkeep Chrome extension, showing three subscriptions and upcoming renewals">
+  <br>
+  <em>The Chrome extension</em>
+</p>
 
 ## Tech stack
 
