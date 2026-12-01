@@ -30,7 +30,7 @@ Subscriptions are easy to start and easy to forget. People lose track of what th
 ## Architecture
 
 ```mermaid
-flowchart LR
+flowchart TB
     App["Mobile app"] --> Auth["Supabase Auth"]
     Ext["Chrome extension"] --> Auth
     Auth --> DB[("Postgres with row-level security")]
